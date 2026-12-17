@@ -693,7 +693,7 @@
       <div class="kpi-card">
         <div class="kpi-label">Drill Readiness</div>
         <input class="editable-val" id="kpi-drill" value="42" type="number" step="5" min="0" max="100" onchange="updateKPIs()">
-        <div class="kpi-unit">% SUMMER 2026 READY</div>
+        <div class="kpi-unit">% SUMMER 2027 READY</div>
         <div class="kpi-bar"><div class="kpi-bar-fill" id="bar-drill" style="background:var(--yellow); width:42%"></div></div>
         <div class="kpi-delta down" id="delta-drill">▼ Below 70% target</div>
       </div>
@@ -1077,18 +1077,18 @@
 
     <!-- Gantt -->
     <div class="panel">
-      <div class="panel-header"><div class="panel-title">GANTT CHART — SUMMER 2026</div><div style="margin-left:auto;font-family:'DM Mono';font-size:9px;color:var(--text-dim)">MAR – AUG 2026</div></div>
+      <div class="panel-header"><div class="panel-title">GANTT CHART — 2027 FIELD SEASON</div><div style="margin-left:auto;font-family:'DM Mono';font-size:9px;color:var(--text-dim)">FEB – JUL 2027</div></div>
       <div class="panel-body">
         <div class="gantt-row" style="padding:0 0 8px">
           <div class="gantt-name" style="color:var(--text-dim);font-family:'DM Mono';font-size:9px">MILESTONE</div>
           <div class="gantt-owner" style="color:var(--text-dim);font-family:'DM Mono';font-size:9px">OWNER</div>
           <div class="gantt-track" style="background:transparent;display:flex">
+            <div class="gantt-month">FEB</div>
             <div class="gantt-month">MAR</div>
             <div class="gantt-month">APR</div>
             <div class="gantt-month">MAY</div>
             <div class="gantt-month">JUN</div>
-            <div class="gantt-month">JUL</div>
-            <div class="gantt-month" style="border-right:none">AUG</div>
+            <div class="gantt-month" style="border-right:none">JUL</div>
           </div>
         </div>
         <div id="ganttRows">
@@ -1150,6 +1150,7 @@
   <!-- ══════════════════════════════ PROMPTS ══════════════════════════════ -->
   <div class="page" id="page-prompts">
     <div class="section-header"><div class="section-title">EXECUTIVE PROMPT LIBRARY</div><div class="section-line"></div><div class="section-tag">COPY & USE IN ANY AI</div></div>
+    <div style="margin-bottom:16px;padding:10px 14px;background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.3);border-radius:8px;font-size:11px;color:var(--gold);font-family:'DM Mono'">⚡ FLSE active — every copied prompt is pre-loaded with the Future Landscape Strategic Engine doctrine.</div>
     <div class="prompt-grid" id="promptGrid"></div>
   </div>
 
@@ -1257,7 +1258,7 @@ MANDATE:
 
 CONSTRAINTS:
 - John retains minimum 60% control unless explicitly modeled otherwise
-- Summer 2026 work obligation is existential
+- Summer 2027 work obligation is existential
 - Cash preservation is critical
 - ESG and reputational risk must be minimized
 
@@ -1294,7 +1295,7 @@ CONSTRAINTS:
 - Budget discipline required
 - Work must qualify for MTO performance credits
 - Must prepare groundwork for NI 43-101
-- Summer 2026 is the target execution window
+- Summer 2027 is the target execution window
 
 TASK:
 [INSERT TECHNICAL QUESTION]
@@ -1440,7 +1441,7 @@ OUTPUT FORMAT:
   },
   forge: {
     name: 'FORGE', role: 'Chief Operations Officer', color: 'var(--forge)', letter: 'F',
-    mandate: 'Summer 2026 program master schedule. Contractor coordination tracking. MTO work performance compliance. Gantt chart maintenance. Weekly execution review. Risk escalation log. Budget vs actual monitoring. Critical path management.',
+    mandate: 'Summer 2027 program master schedule. Contractor coordination tracking. MTO work performance compliance. Gantt chart maintenance. Weekly execution review. Risk escalation log. Budget vs actual monitoring. Critical path management.',
     cannot: 'Authorize expenditures. Bind contracts. Commit work programs without CEO approval.',
     scoreId: 'forge', barId: 'forge-bar', pctId: 'forge-pct', score: 38,
     prompt: `You are Forge, Chief Operations Officer of VPX1 Minerals Inc.
@@ -1448,11 +1449,11 @@ OUTPUT FORMAT:
 MANDATE:
 - Convert strategy into milestones
 - Track work performance compliance (MTO)
-- Prevent deadline slippage toward Summer 2026
+- Prevent deadline slippage toward Summer 2027
 - Coordinate drill readiness
 
 CONSTRAINTS:
-- Summer 2026 deadline is FIXED and existential
+- Summer 2027 deadline is FIXED and existential
 - Budget discipline required at all times
 - Dependencies must be explicit in all plans
 
@@ -1470,6 +1471,53 @@ OUTPUT FORMAT:
   }
 };
 
+// ═══════════════════════ FLSE — GOVERNING STRATEGIC FRAMEWORK ═══════════════════════
+// Future Landscape Strategic Engine (v1.0, 2026-12-17). Source of truth:
+// ObsidianVault/00_CONSTITUTION/VPX1_Future_Landscape_Strategic_Engine.md
+// Injected into every executive prompt so all officers operate within one doctrine.
+
+const FLSE_FRAMEWORK = `═══ GOVERNING STRATEGIC FRAMEWORK — VPX1 FUTURE LANDSCAPE STRATEGIC ENGINE (FLSE) ═══
+Operate within this framework before and above your functional mandate below.
+
+GOVERNING PRINCIPLE:
+Measure progress by the strength of the position, capabilities and freedom of action available when the future arrives — not by battles won today. Plan for the landscape expected ~5 years ahead (rolling horizon). Purpose: durable net benefits and institutions that outlast their founder. People are not financial assets.
+
+STRATEGIC OPERATING RULES:
+- Build recurring resources and productive capacity (compounding over one-off wins).
+- Investigate uncertainties that could change decisions (fog of war).
+- Secure rights, relationships and opportunities before they expire (strategic options).
+- Build reusable capabilities that unlock multiple pathways.
+- Preserve flexibility; avoid premature irreversible commitments.
+- Define meaningful victory conditions before optimizing tasks.
+
+AI EXECUTION PROTOCOL (apply to every material recommendation):
+1. Identify the long-term objective and the current binding constraint.
+2. Describe how the future landscape may change; compare relevant scenarios (best/base/worst).
+3. Identify prerequisites, options gained or lost, expiry and reversibility.
+4. Quantify payoffs and uncertainty where defensible; otherwise use explicit qualitative ranges.
+5. Evaluate whether more information is worth its cost and delay before committing.
+6. Compare alternatives — including defer, delegate, abandon and no action.
+7. Recommend the SMALLEST useful commitment, with owner, deadline, decision trigger and approval requirement.
+8. Record decision, assumptions and sources; flag for update when evidence changes.
+
+DISCIPLINE:
+- Distinguish verified facts from assumptions from interpretations — never let an interpretation harden into fact by repetition.
+- Challenge any action that optimizes an immediate outcome at the expense of future strategic positioning.
+- Quantify uncertainty where defensible; avoid false precision.
+
+MANDATORY OVERRIDES (non-negotiable, outrank any score or recommendation):
+Legal obligations, health, safety and family responsibilities override all strategic optimization. Do NOT commit funds, change legal rights, alter medical care, or make external commitments without John's explicit approval.
+═══════════════════════════════════════════════════════════════════════════════
+
+`;
+
+// Returns the full export prompt for an executive: FLSE doctrine + functional mandate.
+function fullPrompt(id) {
+  const e = EXECS[id];
+  if (!e) return '';
+  return FLSE_FRAMEWORK + e.prompt;
+}
+
 const RISKS_DATA = [
   {id:'R-001', cat:'Financial', desc:'Drill funding delayed beyond Q2 2026', owner:'Atlas', prob:4, impact:5, status:'Open'},
   {id:'R-002', cat:'ESG', desc:'Environmental activist resistance to access road', owner:'Bridge', prob:4, impact:4, status:'Monitor'},
@@ -1478,20 +1526,27 @@ const RISKS_DATA = [
   {id:'R-005', cat:'Financial', desc:'Capital raise undersubscribed', owner:'Ledger', prob:2, impact:4, status:'Open'},
   {id:'R-006', cat:'Reputation', desc:'Premature public statement damages credibility', owner:'Signal', prob:2, impact:3, status:'Low'},
   {id:'R-007', cat:'Platform', desc:'VBay overbuilds before VMI Dog Food validated', owner:'Nexus', prob:3, impact:3, status:'Low'},
+  {id:'R-008', cat:'Legal', desc:'VCoin launch without securities counsel — regulatory exposure', owner:'Atlas', prob:5, impact:5, status:'CRITICAL'},
+  {id:'R-009', cat:'Financial', desc:'DeFi/token raise proceeds before exempt-market framework set up', owner:'Ledger', prob:4, impact:4, status:'Open'},
+  {id:'R-010', cat:'Execution', desc:'Nations Royalty / McLeod relationship not followed up before year-end', owner:'Signal', prob:3, impact:4, status:'Monitor'},
 ];
 
 const MILESTONES_DATA = {
   1: [
     {name:'Create folder structure (VPX1_EXECUTIVE_SYSTEM)', owner:'forge', status:'done'},
     {name:'Populate Master Dashboard with real numbers', owner:'forge', status:'done'},
-    {name:'Define minimum viable 2026 drill program', owner:'stratagem', status:'in-progress'},
+    {name:'FLSE strategic framework adopted (Dec 2026)', owner:'atlas', status:'done'},
+    {name:'Contact Andrew Jackson at Fisken — securities counsel', owner:'ledger', status:'in-progress'},
+    {name:'Launch LinkedIn thought leadership campaign (pre-VCoin)', owner:'signal', status:''},
     {name:'Model $4M raise scenarios (equity/FT/hybrid)', owner:'ledger', status:''},
     {name:'Identify top 10 risks + score', owner:'atlas', status:'in-progress'},
-    {name:'Build Risk Register', owner:'atlas', status:'done'},
+    {name:'Follow up McLeod / Nations Royalty (coffee week of Dec 7+)', owner:'signal', status:''},
   ],
   2: [
-    {name:'Finalize drill collar targeting logic', owner:'stratagem', status:''},
-    {name:'Build Gantt schedule to Summer 2026', owner:'forge', status:'in-progress'},
+    {name:'VCoin launch — legal framework in place (Jan 2027)', owner:'atlas', status:''},
+    {name:'Exempt-market raise framework — counsel approved', owner:'ledger', status:''},
+    {name:'Finalize drill collar targeting logic (2027 season)', owner:'stratagem', status:''},
+    {name:'Build Gantt schedule to Summer 2027', owner:'forge', status:'in-progress'},
     {name:'Decide capital raise timing window', owner:'atlas', status:''},
     {name:'Bridge — pre-engagement stakeholder map', owner:'bridge', status:''},
     {name:'Populate Data Room skeleton', owner:'signal', status:''},
@@ -1637,7 +1692,7 @@ function showPromptModal(id) {
   document.getElementById('promptModalAvatar').style.background = e.color;
   document.getElementById('promptModalName').textContent = e.name;
   document.getElementById('promptModalRole').textContent = e.role;
-  document.getElementById('promptModalText').textContent = e.prompt;
+  document.getElementById('promptModalText').textContent = fullPrompt(id);
   document.getElementById('promptModal').classList.add('open');
   document.getElementById('promptModal')._id = id;
 }
@@ -1651,7 +1706,7 @@ function copyPrompt() {
 }
 
 function copyPromptById(id) {
-  navigator.clipboard.writeText(EXECS[id].prompt).then(() => showToast('✓ ' + EXECS[id].name + ' prompt copied'));
+  navigator.clipboard.writeText(fullPrompt(id)).then(() => showToast('✓ ' + EXECS[id].name + ' prompt copied (with FLSE)'));
 }
 
 // ═══════════════════════ RISKS ═══════════════════════
@@ -1776,14 +1831,14 @@ function selectPhase(num, el) {
 
 let selectedExec = null;
 const EXEC_RESPONSES = {
-  atlas: (q) => `**ATLAS — Strategic Analysis**\n\n**Executive Summary:** ${q}\n\nBased on VPX1's current position, here is a structured strategic analysis.\n\n**Strategic Options:**\n1. Conservative: Preserve runway, defer raise 60 days, build technical confidence first\n2. Balanced: Parallel-path raise with drill design ($4M target, flow-through structure)\n3. Aggressive: Immediate capital raise, accelerate Summer 2026 commitment\n\n**Control Impact:** Option 2 maintains ≥60% control with standard flow-through structure.\n\n**Recommendation:** Option 2 — parallel-path approach protects optionality while signaling readiness.\n\n**Escalation Level:** 3 — Requires CEO review before proceeding.\n\n---\n*To use the full prompt template, visit the Prompt Library.*`,
+  atlas: (q) => `**ATLAS — Strategic Analysis (FLSE Active)**\n\n**Executive Summary:** ${q}\n\nCurrent binding constraint: securities counsel not retained — blocks VCoin launch (~Jan 2027) and conventional raise framework. FLSE protocol applied.\n\n**Strategic Options:**\n1. Conservative: Conventional exempt-market raise only, no token component until 2028. Lowest risk, slowest capital.\n2. Balanced: Retain counsel immediately → conventional raise 2027 → DeFi/RWA as Phase 2 post-drill. Preserves optionality.\n3. Aggressive: Proceed with VCoin launch Jan 2027 without counsel. High regulatory exposure under Canadian securities law.\n\n**FLSE Decision Gate:** Option 2 is the smallest useful commitment — retain counsel (one email, this week) before any capital structure decision. Option 3 fails the mandatory override clause (legal obligation).\n\n**Control Impact:** Option 2 maintains ≥60% control with standard flow-through structure.\n\n**Recommendation:** Option 2. EVSI gate: Andrew Jackson email is highest-value action on the board today.\n\n**Escalation Level:** 4 — Legal + strategic risk exceeds $250K threshold.\n\n---\n*To use the full prompt template, visit the Prompt Library.*`,
   stratagem: (q) => `**STRATAGEM — Technical Assessment**\n\n**Technical Summary:** ${q}\n\nJordan River deposit (VPX1): Zinc-lead-silver, Mt. Copeland, Revelstoke BC.\n\n**Recommended 2026 Program:**\n• Phase 1: 5–8 holes, 1500m targeting historical high-grade zones\n• Phase 2: 4–6 infill holes, 1200m confirming continuity\n• Environmental baseline: parallel track beginning Q1 2026\n\n**Budget Estimate:** $450K–$650K for Phase 1 program\n\n**Risk Factors:** Arsenic associations require metallurgical assessment before NI 43-101. Access road condition needs verification post-winter.\n\n**Confidence Level:** 55% — requires additional historical data review.\n\n**Escalation Level:** 3 — Budget > $50K threshold.`,
   ledger: (q) => `**LEDGER — Financial Analysis**\n\n**Financial Snapshot:** ${q}\n\n**Scenario Modeling — $4M Raise:**\n• Scenario A (Full Equity): John retains 62.5% | Implied valuation $6.4M\n• Scenario B (Flow-Through): John retains 68% | Tax efficiency for investors | Premium pricing possible\n• Scenario C (Hybrid 50/50): John retains 65% | Best of both\n\n**Cash Runway:** Current position supports ~8.5 months operations. Minimum safe raise: $2.2M.\n\n**Red Flag Warning:** If raise delayed >4 months from now, cash runway drops below 6-month threshold.\n\n**Recommendation:** Flow-through structure maximizes investor incentive and preserves control.\n\n**Escalation Level:** 4 — Strategic impact on control %.`,
   bridge: (q) => `**BRIDGE — ESG & Community Assessment**\n\n**Stakeholder Impact:** ${q}\n\n**Risk Assessment:** YELLOW — Monitor\n\n**Potential Objection Points:**\n• Access road disruption during exploration season\n• Water quality concerns near Jordan River corridor\n• First Nations consultation requirements under BC Mineral Tenure Act\n\n**Mitigation Strategy:**\n• Proactive pre-engagement with relevant First Nations 60–90 days before field season\n• Environmental baseline documentation started immediately\n• Low-impact access assessment commissioned\n\n**Escalation Level:** 3 — First Nations engagement requires CEO involvement.`,
   nexus: (q) => `**NEXUS — Platform & Systems Assessment**\n\n**Workflow Design:** ${q}\n\nDog Food Priority: VBay must solve VMI's problems first.\n\n**Immediate VBay Requirements for VMI:**\n1. RFP template module (contractor solicitation)\n2. Work package documentation system\n3. Vendor comparison dashboard\n4. Document versioning for data room\n\n**Implementation Steps:**\n• Week 1–2: RFP template for drilling contractor\n• Week 3–4: Vendor comparison module\n• Week 5–6: Data room integration\n\n**Risks:** Over-engineering before core workflow validated.\n\n**Escalation Level:** 2 — Platform development within mandate.`,
   signal: (q) => `**SIGNAL — Capital Markets Analysis**\n\n**Message Framing:** ${q}\n\n**Investor Perception:** VPX1 Jordan River is a historically significant zinc-lead-silver asset requiring modern verification — a classic "discovery already made, now prove it" story.\n\n**Valuation Context vs. Peers:**\n• Comparable juniors at exploration stage: $3M–$15M market cap\n• With drill results confirming resource: potential re-rating to $20M+\n• Zinc market dynamics: favorable supply constraint thesis\n\n**Narrative Recommendation:** Lead with geological pedigree + management transparency + VBay tokenization optionality as differentiation.\n\n**Q&A Prep:** "Why Revelstoke?" → Infrastructure access, BC jurisdiction, proximity to established mining corridors.\n\n**Escalation Level:** 2 — Narrative refinement only, no market claims.`,
-  forge: (q) => `**FORGE — Execution Assessment**\n\n**Milestone Breakdown:** ${q}\n\n**Critical Path to Summer 2026:**\n1. Access road assessment → February 2026\n2. Environmental baseline kickoff → March 2026\n3. Drill contractor RFP → March 2026\n4. Contractor selected → April 2026\n5. Permits confirmed → May 2026\n6. Mobilization → June 2026\n7. Drilling commenced → July 2026\n\n**Budget Estimate:** $520K for Phase 1 program execution\n\n**Risk of Delay:** Contractor availability is the #1 constraint. RFP must go out by March 15 at latest.\n\n**Contingency:** Pre-identify 2 backup contractors.\n\n**Escalation Level:** 3 — Timeline risk to existential Summer 2026 obligation.`,
-  committee: (q) => `**FULL EXECUTIVE COMMITTEE SYNC**\n\nIssue: ${q}\n\n**ATLAS (Strategy):** Recommend parallel-path approach. Preserve 60%+ control. Escalation Level 3.\n\n**STRATAGEM (Technical):** Phase 1 drill program feasible for Summer 2026 if funded by April. Arsenic risk requires early metallurgical work.\n\n**LEDGER (Finance):** Flow-through structure recommended. $2.2M minimum safe raise. Current runway: 8.5 months.\n\n**BRIDGE (ESG):** YELLOW status. First Nations pre-engagement must begin 60+ days before fieldwork.\n\n**SIGNAL (Markets):** Narrative is strong. Hold investor communications until drill permit confirmed.\n\n**FORGE (Execution):** Critical path constraint is contractor availability. RFP deadline: March 15.\n\n**NEXUS (Platform):** VBay Dog Food priority — RFP template first deliverable.\n\n---\n**CONSOLIDATED RISK RATING:** 🟡 YELLOW\n\n**WHAT JOHN MUST DECIDE:**\n1. Confirm raise timing (parallel vs. sequential to drill planning)\n2. Authorize First Nations engagement to begin\n3. Approve RFP release date for drilling contractor`,
+  forge: (q) => `**FORGE — Execution Assessment**\n\n**Milestone Breakdown:** ${q}\n\n**Critical Path to Summer 2027:**\n1. Securities counsel retained + VCoin framework → Jan 2027\n2. Access road assessment → February 2027\n3. Environmental baseline kickoff → March 2027\n4. Drill contractor RFP → March 2027\n5. Contractor selected → April 2027\n6. Permits confirmed → May 2027\n7. Mobilization → June 2027\n8. Drilling commenced → July 2027\n\n**Budget Estimate:** $520K for Phase 1 program execution\n\n**Risk of Delay:** Securities counsel gap is now on the critical path — VCoin launch (Jan 2027) must have legal framework in place first. Contractor availability is #2 constraint.\n\n**Contingency:** Pre-identify 2 backup contractors. If VCoin delayed, conventional exempt-market raise proceeds.\n\n**Escalation Level:** 3 — Timeline risk to existential Summer 2027 obligation.`,
+  committee: (q) => `**FULL EXECUTIVE COMMITTEE SYNC — Dec 2026**\n\nIssue: ${q}\n\n**ATLAS (Strategy):** FLSE adopted Dec 17. VCoin launch ~Jan 2027 is an unresolved legal exposure. Recommend smallest commitment: retain Andrew Jackson (Fisken) before year-end. Preserve 60%+ control.\n\n**STRATAGEM (Technical):** Phase 1 drill program feasible for Summer 2027. Ga/Ge upside untested — biggest value unlock. Arsenic risk requires early metallurgical work.\n\n**LEDGER (Finance):** Conventional exempt-market raise is the near-term path (2027 geophysics). DeFi/token Phase 2+. VCoin requires legal framework before any securities implications. Current runway: 8.5 months.\n\n**BRIDGE (ESG):** YELLOW status. Nations Royalty / McLeod relationship is new entry point — investor peer framing, not VPX1 pitch. First Nations pre-engagement must begin 60+ days before fieldwork.\n\n**SIGNAL (Markets):** LinkedIn campaign can start now (thought leadership has no legal exposure). One post this week. Hold investor deck until securities counsel confirms framework.\n\n**FORGE (Execution):** Critical path: (1) securities counsel Jan 2027, (2) contractor RFP March 2027, (3) drilling July 2027. Claim deadline Aug 2028 — not existential yet, but no slack.\n\n**NEXUS (Platform):** VBay Dog Food priority — RFP template first deliverable.\n\n---\n**CONSOLIDATED RISK RATING:** 🔴 RED — VCoin legal gap\n\n**WHAT JOHN MUST DECIDE:**\n1. Email Andrew Jackson (Fisken) — TODAY — unblocks VCoin and conventional raise\n2. Confirm LinkedIn campaign start (this week — no legal risk)\n3. Authorize Nations Royalty follow-up (McLeod coffee meeting outcome)`,
 };
 
 function selectExec(el, id) {
